@@ -10,7 +10,7 @@ An instrument panel that proves division and multiplication can be true inverses
 
 ## 🔗 Live Demo
 
-[**precision-loop live →**](https://your-username.github.io/precision-loop/)
+[**precision-loop live →**]https://alizatasawer.github.io/divide-multiply-precision/
 *(replace with your actual GitHub Pages link once deployed)*
 
 ## 💡 The Idea
