@@ -6,7 +6,7 @@ An instrument panel that proves division and multiplication can be true inverses
 
 100 ÷ 3 = 33.3. Multiply that back by 3 and you get 99.9, not 100. The gap isn't a bug in your code — it's rounding, quietly eating precision the moment you reuse a *displayed* number instead of the *stored* one. Precision Loop makes that gap visible, then closes it.
 
-![Precision Loop preview](preview.png)
+
 
 ## 🔗 Live Demo
 
